@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>REST Countries - wyszukiwanie po stolicy</title>
+</head>
+<body>
+    <h1>Wyszukiwarka krajów wg stolicy</h1>
+    <form id="search-form">
+        <label for="capital-input">Stolica:</label>
+        <input id="capital-input" name="capital" type="text" placeholder="np. Warsaw" required>
+        <button type="submit">Szukaj</button>
+    </form>
+    <div id="error" class="error" role="alert" aria-live="polite"></div>
+    <table id="results-table" aria-live="polite">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Capital</th>
+                <th>Population</th>
+                <th>Region</th>
+            </tr>
+        </thead>
+        <tbody>
+        </tbody>
+        <caption>Dane pochodzą z REST Countries API.</caption>
+    </table>
+
+    <script src="script.js"></script>
+</body>
+</html>
